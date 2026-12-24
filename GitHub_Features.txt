@@ -1,0 +1,18 @@
+Features and Advantages of GitHub
+
+Features:
+1. Version Control
+2. Repository Management
+3. Branching and Merging
+4. Collaboration
+5. Issue Tracking
+6. Pull Requests
+7. Project Management
+
+Advantages:
+1. Easy project management.
+2. Team collaboration.
+3. Tracks changes in files.
+4. Provides cloud-based storage.
+5. Supports open-source projects.
+6. Helps developers work together.
