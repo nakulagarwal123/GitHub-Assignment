@@ -1,0 +1,15 @@
+GitHub Fundamentals and Repository Creation
+
+Assignment Title: GitHub Fundamentals and Repository Creation
+
+Objective:
+To understand GitHub fundamentals and gain practical knowledge of repository management.
+
+Practical Tasks:
+1. Create a GitHub account.
+2. Create a public repository named GitHub-Assignment.
+3. Upload at least three files.
+4. Create a README.md file.
+
+Learning Outcome:
+Understand GitHub fundamentals, repository creation, file uploading and basic project management.
