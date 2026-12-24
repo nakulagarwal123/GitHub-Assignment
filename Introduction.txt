@@ -1,0 +1,8 @@
+Introduction to GitHub
+
+GitHub is a cloud-based platform used for hosting and managing projects.
+
+It uses Git, a version control system, to track changes in files.
+
+GitHub allows users to upload files, create repositories,
+manage projects and collaborate with other developers.
