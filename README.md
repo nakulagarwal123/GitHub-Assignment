@@ -1,7 +1,7 @@
 # GitHub Fundamentals and Repository Creation
 
 ## Student Details
-- **Name:** [Your Full Name]
+- **Name:** [Nakul Agarwal]
 - **Course:** B.Tech
 - **Assignment:** GitHub Fundamentals and Repository Creation
 
